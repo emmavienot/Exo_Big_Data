@@ -1,0 +1,11 @@
+requirements
+
+streamlit
+numpy 
+pandas 
+matplotlib
+seaborn
+scikit-learn
+plotly
+openpyxl
+ipykernel
