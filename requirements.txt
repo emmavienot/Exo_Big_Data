@@ -1,8 +1,8 @@
-requirements
+# liste des requirements
 
 streamlit
-numpy 
-pandas 
+numpy
+pandas
 matplotlib
 seaborn
 scikit-learn
